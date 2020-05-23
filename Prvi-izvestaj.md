@@ -1,1 +1,1 @@
-Zavrseno iscrtavanje glavnog igraca i pomocnih objekata. Zavrsena animacija kretanja na komande igraca. Potrebno obezbediti da se igrac krece po mapi. Takodje isto uraditi i za ostale onjekte.
+![Screenshot za prvi izvestaj](/images/Screenshot from 2020-05-23 15-54-16.png)Zavrseno iscrtavanje glavnog igraca i pomocnih objekata. Zavrsena animacija kretanja na komande igraca. Potrebno obezbediti da se igrac krece po mapi. Takodje isto uraditi i za ostale onjekte.
