@@ -1,0 +1,1 @@
+Zavrseno iscrtavanje glavnog igraca i pomocnih objekata. Zavrsena animacija kretanja na komande igraca. Potrebno obezbediti da se igrac krece po mapi. Takodje isto uraditi i za ostale onjekte.
