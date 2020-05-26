@@ -1,0 +1,1 @@
+Zavrseno sa iscrtavanjem i animacijom glavnog igraca. Zavrseno sa iscrtavanjem i animacijom runner-a. Potrebna za iscrtan dijamant bolje odrediti koordinate random metodom. Iscrtati 2D mapu, i jos sta treba po potrebi popraviti.
