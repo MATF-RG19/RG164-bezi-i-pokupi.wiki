@@ -1,0 +1,1 @@
+Zavrsena animacija glavnog igraca, runnera i diamonda. Zavrseno iscrtavanje mape.
